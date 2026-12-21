@@ -1460,6 +1460,7 @@ xterm.png <- xterm_32x32.png
 xterm.png <- xterm_48x48.png
 yakuake.png <- org.kde.yakuake.png
 yast.png <- yast2.png
+zed.png <- dev.zed.Zed.png
 zenmap.png <- org.nmap.Zenmap.png
 zim.png <- org.zim_wiki.Zim.png
 zotero.png <- org.zotero.Zotero.png
