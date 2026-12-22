@@ -159,6 +159,7 @@ boinc.png <- boincmgr.png
 bootloader.png <- boot-repair.png
 bootloader.png <- bum.png
 bootloader.png <- grub-customizer.png
+bottles.png <- com.usebottles.bottles.png
 boxes.png <- gnome-boxes.png
 boxes.png <- org.gnome.Boxes.png
 brackets.png <- io.brackets.Brackets.png
